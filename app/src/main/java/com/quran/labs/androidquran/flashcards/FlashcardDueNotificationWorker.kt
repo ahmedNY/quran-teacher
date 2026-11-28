@@ -251,7 +251,6 @@ object FlashcardDueNotificationScheduler {
       .setCategory(NotificationCompat.CATEGORY_REMINDER)
       .setDefaults(NotificationCompat.DEFAULT_ALL)
       .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
-      .setFullScreenIntent(pendingIntent, true)
       .setAutoCancel(true)
       .setContentIntent(pendingIntent)
       .build()
