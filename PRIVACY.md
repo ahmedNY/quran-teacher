@@ -42,4 +42,4 @@ If this policy changes, the updated version will be published at this address wi
 
 ## Contact
 
-Questions about this policy: open an issue at https://github.com/Yousif-GO/quran-teacher/issues
+Questions about this policy: open an issue at https://github.com/ahmedNY/quran-teacher/issues
